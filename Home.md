@@ -1,12 +1,12 @@
 BIENVENIDO A RESIDENTES: EQUIPO LLENO DE PASION Y EXCELENCIA
 
 
-* **Juan Alejandro Diaz Lote**
+* > **Juan Alejandro Diaz Lote:**
 
-* **Mariana Rojas Galavís**
+* > **Mariana Rojas Galavís:**
 
-* **Juan Sebastián Barreto Jiménez**
+* > **Juan Sebastián Barreto Jiménez:**
 
-* **Andres Ricardo Porras Escobar**
+* > **Andres Ricardo Porras Escobar:**
 
-* **Janet Chen He**
+* > **Janet Chen He:**
