@@ -9,6 +9,7 @@ Integrantes:
 * > **Mariana Rojas Galavís:**
 
 * > **Juan Sebastián Barreto Jiménez:**
+  >  
 
 * > **Andres Ricardo Porras Escobar:**
 
@@ -16,4 +17,4 @@ Integrantes:
 
 * > **María José Niño Rodríguez:**
 
-* > **David Santiago Quintana Echavarria:**
+* > **David Santiago Quintana Echavarría:**
