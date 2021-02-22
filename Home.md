@@ -1,5 +1,8 @@
 BIENVENIDO A AdaMaria: EQUIPO LLENO DE PASION Y EXCELENCIA
 
+Proyecto: Residentes
+
+Integrantes:
 
 * > **Juan Alejandro Diaz Lote:**
 
@@ -10,3 +13,7 @@ BIENVENIDO A AdaMaria: EQUIPO LLENO DE PASION Y EXCELENCIA
 * > **Andres Ricardo Porras Escobar:**
 
 * > **Janet Chen He:**
+
+* > **María José Niño Rodríguez:**
+
+* > **David Santiago Quintana Echavarria:**
