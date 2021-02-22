@@ -9,7 +9,20 @@ Integrantes:
 * > **Mariana Rojas Galavís:**
 
 * > **Juan Sebastián Barreto Jiménez:**
-  >  ![](https://livejaverianaedu-my.sharepoint.com/personal/juan_barreto_javeriana_edu_co/_layouts/15/Lightbox.aspx?url=https%3A%2F%2Flivejaverianaedu%2Dmy%2Esharepoint%2Ecom%2Fpersonal%2Fjuan%5Fbarreto%5Fjaveriana%5Fedu%5Fco%2FDocuments%2FNotes%202020%2FFotoPerfilFacu%2Ejpeg)
+
+      Soy estudiante de ingeniería electrónica e ingeniería de sistemas en noveno y quinto semestre respectivamente en la Pontificia Universidad 
+      Javeriana en la ciudad de Bogotá, estoy enfocado en el área de digitales y señales, en donde he podido realizar el desarrollo de proyectos
+      en el ámbito digital, tanto en sistemas embebidos como en el desarrollo de hardware en FPGA.
+      Lenguajes de programación:
+        1. Conocimiento intermedio.
+            A. C/C++
+            B. Matlab.
+            C. Java.
+        2. Conocimiento básico.
+            A. Python.
+      Lenguaje de descripción de hardware.
+        1. Conocimiento intermedio / Avanzado.
+            A. VHDL
 
 * > **Andres Ricardo Porras Escobar:**
 
