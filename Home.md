@@ -16,14 +16,13 @@ Integrantes:
       en el área de digitales y señales, en donde he podido realizar el desarrollo de proyectos en 
       el ámbito digital, tanto en sistemas embebidos como en el desarrollo de hardware en FPGA.
       Lenguajes de programación:
-        1. Conocimiento intermedio.
+        1. Experiencia en:
             A. C/C++
             B. Matlab.
             C. Java.
-        2. Conocimiento básico.
-            A. Python.
+            D. Python.
       Lenguaje de descripción de hardware.
-        1. Conocimiento intermedio / Avanzado.
+        1. Experiencia en:
             A. VHDL
 
 * > **Andres Ricardo Porras Escobar:**
