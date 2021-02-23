@@ -11,6 +11,10 @@ Integrantes:
 
 * > **Juan Sebastián Barreto Jiménez:**
 
+
+     ![](https://media-exp1.licdn.com/dms/image/C4E03AQGcT9zFC0zTSw/profile-displayphoto-shrink_800_800/0/1593478294134?e=1619654400&v=beta&t=PAgrZHecj1uzw9zOSpEcLGQYqkHqBQm_q1MDb8tpSqc)
+
+
       Soy estudiante de ingeniería electrónica e ingeniería de sistemas en noveno y quinto semestre 
       respectivamente en la Pontificia Universidad Javeriana en la ciudad de Bogotá, estoy enfocado
       en el área de digitales y señales, en donde he podido realizar el desarrollo de proyectos en 
