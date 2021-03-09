@@ -1,4 +1,4 @@
-BIENVENIDO A AdaMaria: EQUIPO LLENO DE PASION Y EXCELENCIA
+<img src="https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/AdaMaria.jpg" width="800">
 
 Proyecto: Residentes
 
