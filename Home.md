@@ -58,7 +58,7 @@ Integrantes:
       
 * > **María José Niño Rodríguez:**
 
-   <img src="https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/maliaaaa.png" width="600">
+   <img src="https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/maliaaaa.png" width="400">
  
      Estudiante de noveno semestre de ingeniería electrónica y cuarto de ingeniería de sistemas en la Pontificia 
      Universidad Javeriana. Tiene 21 años y vive actualmente en Bogotá. Cuenta con experiencia en programación
