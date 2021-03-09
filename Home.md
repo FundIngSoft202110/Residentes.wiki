@@ -30,6 +30,7 @@ Integrantes:
             A. VHDL
 
 * > **Andres Ricardo Porras Escobar:**
+## ### a
 
 * > **Janet Chen He:**
 
