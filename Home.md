@@ -13,6 +13,7 @@ Integrantes:
 
 * > **Mariana Rojas Galavís:**
       
+     ![](https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/Mr.jpeg)
      Soy estudiante de quinto semestre del programa de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Vivo en Bogotá y tengo 19 años. 
      En cuanto a mi experiencia en la programación, he trabajado con : C++, SQL, Java, C y Python. 
      Mi rol en el equipo es de desarrolladora. 
