@@ -43,6 +43,8 @@ Integrantes:
 
 * > **Janet Chen He:**
 
+      ![](https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/foto.jpeg)
+
       Soy estudiante de doble programa, ingeniería electrónica en decimo semestre e ingeniería de sistemas en 
       cuarto semestre de la Pontificia Universidad Javeriana en la ciudad de Bogotá, tengo énfasis
       en el área de digitales y señales. Respecto a mi experiencia en la programación, he trabajado con los 
