@@ -44,7 +44,7 @@ Integrantes:
 * > **Janet Chen He:**
 
 
-      ![](https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/foto.jpeg)
+      ![](https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/FotoPerfilFacu.jpeg)
 
 
       Soy estudiante de doble programa, ingeniería electrónica en decimo semestre e ingeniería de sistemas en 
