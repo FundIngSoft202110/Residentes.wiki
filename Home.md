@@ -55,6 +55,6 @@ Integrantes:
       lenguajes: C/C++, Java, Phyton, Matlab y VDHL. 
       
 * > **María José Niño Rodríguez:**
-<img src="https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/maliaaaa.png" width="200">
+<img src="https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/maliaaaa.png" width="600">
 
 * > **David Santiago Quintana Echavarría:**
