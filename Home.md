@@ -43,6 +43,11 @@ Integrantes:
 
 * > **Janet Chen He:**
 
+      Soy estudiante de doble programa, ingeniería electrónica en decimo semestre e ingeniería de sistemas en 
+      cuarto semestre de la Pontificia Universidad Javeriana en la ciudad de Bogotá, tengo énfasis
+      en el área de digitales y señales. Respecto a mi experiencia en la programación, he trabajado con los 
+      lenguajes: C/C++, Java, Phyton, Matlab y VDHL. 
+      
 * > **María José Niño Rodríguez:**
 
 * > **David Santiago Quintana Echavarría:**
