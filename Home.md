@@ -35,9 +35,11 @@ Integrantes:
 
 * > **Andres Ricardo Porras Escobar:**
 
-      Soy estudiante de 5to semestrestre en ingenieria de sistemas de la Pontificia Universidad Javeriana. Tengo de experiencia de
-      programacion en lenguajes como c++, Java y lenguaje ensamblador. Me considero una persona un poco cuadriculada con mis metodologias de 
-      trabajo, aficionado con el orden y las buenas tecnicas al momento de trabajar en equipo.
+      Soy estudiante de 5to semestrestre en ingenieria de sistemas de la Pontificia Universidad Javeriana.
+      Como experiencia de programacion, tengo conocimiento de los lenguajes: c++, Java y lenguaje ensamblador.
+      Actualmente me encuentro aprendiendo de forma individual pyhon, R, y SQl para fines personales y academicos.
+      Me considero una persona un poco cuadriculada con mis metodologias de trabajo, aficionado con el orden 
+      y a las buenas tecnicas al momento de trabajar en equipo.
 
 * > **Janet Chen He:**
 
