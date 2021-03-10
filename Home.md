@@ -1,7 +1,8 @@
 <img src="https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/AdaMaria.jpg" width="800">
 
 Proyecto: Residentes
-    ![](https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/logo%20app%20majo%20sin%20fondo.png)
+
+![](https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/logo%20app%20majo%20sin%20fondo.png)
 
 Integrantes:
 
