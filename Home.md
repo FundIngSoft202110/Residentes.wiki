@@ -38,6 +38,9 @@ Integrantes:
       Lenguaje de descripción de hardware.
         1. Experiencia en:
             A. VHDL
+     Rol en el equipo
+        1. Product owner.
+        2. Scrum team - Desarrollador.
 
 * > **Andres Ricardo Porras Escobar:**
 
