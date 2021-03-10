@@ -26,9 +26,10 @@ Integrantes:
 
 
       Soy estudiante de ingeniería electrónica e ingeniería de sistemas en noveno y quinto semestre 
-      respectivamente en la Pontificia Universidad Javeriana en la ciudad de Bogotá, estoy enfocado
-      en el área de digitales y señales, en donde he podido realizar el desarrollo de proyectos en 
-      el ámbito digital, tanto en sistemas embebidos como en el desarrollo de hardware en FPGA.
+      respectivamente en la Pontificia Universidad Javeriana en la ciudad de Bogotá. Tengo 21 años. 
+      Estoy enfocado en el área de digitales y señales, en donde he podido realizar el desarrollo 
+      de proyectos en el ámbito digital, tanto en sistemas embebidos como en el desarrollo de hardware
+      en FPGA.
       Lenguajes de programación:
         1. Experiencia en:
             A. C/C++
