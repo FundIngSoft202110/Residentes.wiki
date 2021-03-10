@@ -72,3 +72,7 @@ Integrantes:
      Scrum Team - Desarrolladora
 
 * > **David Santiago Quintana Echavarría:**
+   <img src="https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/QuintanaS.jpeg" width="400">
+    Soy de Bogotá, tengo 20 años, soy estudiante de ingeniería electrónica e ingeniería de sistemas en la Pontificia 
+    Universidad Javeriana, con énfasis en sistemas digitales aplicado en adquisición y procesamiento de señales e 
+    inteligencia artificial. Experiencia en proyectos desarrollados en C++, C, Java, Python, JavaScript y Matlab.
