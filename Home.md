@@ -14,9 +14,11 @@ Integrantes:
 * > **Mariana Rojas Galavís:**
       
      ![](https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/Mr.jpeg)
-     Soy estudiante de quinto semestre del programa de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. Vivo en Bogotá y tengo 19 años. 
-     En cuanto a mi experiencia en la programación, he trabajado con : C++, SQL, Java, C y Python. 
-     Mi rol en el equipo es de desarrolladora. 
+
+      Soy estudiante de quinto semestre del programa de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. 
+      Vivo en Bogotá y tengo 19 años. 
+      En cuanto a mi experiencia en la programación, he trabajado con : C++, SQL, Java, C y Python. 
+      Mi rol en el equipo es de desarrolladora. 
       
 
 * > **Juan Sebastián Barreto Jiménez:**
@@ -44,6 +46,8 @@ Integrantes:
         2. Scrum team - Desarrollador.
 
 * > **Andres Ricardo Porras Escobar:**
+
+     ![](https://github.com/FundIngSoft202110/Residentes/blob/main/PicturesTeam/pic%20Andres.jpg)
 
       Soy estudiante de 5to semestrestre en ingenieria de sistemas de la Pontificia Universidad Javeriana.
       Como experiencia de programacion, tengo conocimiento de los lenguajes: c++, Java y lenguaje ensamblador.
